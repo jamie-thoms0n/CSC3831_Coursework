@@ -1,0 +1,47 @@
+{
+  "seed": 40,
+  "samples": 5000,
+  "feature_build_seconds": 0.3453455000417307,
+  "clustering_seconds": 3.5478851669467986,
+  "total_part_b_seconds": 24.342253708047792,
+  "selected": [
+    {
+      "representation": "raw_pixels",
+      "method": "kmeans",
+      "k": 2,
+      "silhouette": 0.16576722865663154,
+      "ari": 0.017274151130347738,
+      "nmi": 0.031349203238515345,
+      "cluster_sizes": "[2096, 2904]"
+    },
+    {
+      "representation": "raw_pixels",
+      "method": "ward",
+      "k": 2,
+      "silhouette": 0.16710264000930386,
+      "ari": 0.004042488754882683,
+      "nmi": 0.011964163829862349,
+      "cluster_sizes": "[3844, 1156]"
+    },
+    {
+      "representation": "rgb_histograms",
+      "method": "kmeans",
+      "k": 2,
+      "silhouette": 0.12768952346940785,
+      "ari": 0.009411831963630365,
+      "nmi": 0.016709907385363727,
+      "cluster_sizes": "[2491, 2509]"
+    },
+    {
+      "representation": "rgb_histograms",
+      "method": "ward",
+      "k": 2,
+      "silhouette": 0.11285488510964967,
+      "ari": 0.0075082303320186915,
+      "nmi": 0.013365937462273415,
+      "cluster_sizes": "[2325, 2675]"
+    }
+  ],
+  "labels_used_only_after_selection": true,
+  "classifier_test_evaluations": 0
+}

@@ -163,3 +163,12 @@
 - Important finding: the RMSE ≤0.05 screen returned zero candidates, but visual inspection found two likely within-training near-duplicate pairs above that threshold. Preserve that limitation rather than claim duplicate-free data. All sampled images remain retained, with redundancy disclosed.
 - Reflection padding replaces the zero-padding augmentation preview's artificial black borders. Candidate augmentation benefits remain untested.
 - Part B and Part C remain to be implemented; classifier training and final test evaluations performed so far: zero. Report and reflections remain student-written.
+
+### 2026-12-07 — Part B implemented and executed
+
+- Notebook now contains **24 executed code cells / 0 Markdown cells**, with **16 inline figures** across Parts A/B. Part B adds nine current figures plus preserved initial plotting variants; full details are in `notes/codex/part_b.md` and `outputs/b_*.csv` / `b_*.json`.
+- Training-only raw pixels **3,072→99 PCs (90.03525732939714% variance)** versus RGB histograms **48→27 PCs (90.60423602667004%)** under the fixed 90% rule; no pretrained features.
+- Completed **56** k-means/Ward configurations over k=2–15, each fitted to 5,000 training images and scored on the same 1,000 rows. All candidate clusters were represented in that scoring subset; all four selected maxima occur at **k=2**.
+- Selected settings/assignment checksums saved before class interpretation. Post-hoc ARI/NMI are weak; both clusters contain every class. Cluster brightness summaries and representative images support coarse appearance grouping rather than ten-class recovery. No parameter changes were made after inspecting class metrics.
+- Two successful fresh-kernel executions; final Part B elapsed time **24.342253708047792 seconds** on the local CPU. Final notebook checks confirm sequential execution, no errors, consistent saved metrics and identical selected assignments across plotting revisions.
+- Part C remains to implement. No classifier training or test evaluation has occurred; report prose and all reflections remain student work.

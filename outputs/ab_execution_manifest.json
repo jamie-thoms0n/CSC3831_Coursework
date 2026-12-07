@@ -1,0 +1,146 @@
+[
+  {
+    "id": "setup",
+    "execution_count": 1,
+    "elapsed_seconds": 10.823027,
+    "outputs": 1
+  },
+  {
+    "id": "data-splits",
+    "execution_count": 2,
+    "elapsed_seconds": 1.796,
+    "outputs": 2
+  },
+  {
+    "id": "a1-channel-stats",
+    "execution_count": 3,
+    "elapsed_seconds": 0.081316,
+    "outputs": 1
+  },
+  {
+    "id": "a1-class-grid",
+    "execution_count": 4,
+    "elapsed_seconds": 0.545954,
+    "outputs": 2
+  },
+  {
+    "id": "a2-exact-duplicates",
+    "execution_count": 5,
+    "elapsed_seconds": 0.035866,
+    "outputs": 1
+  },
+  {
+    "id": "a2-near-duplicates",
+    "execution_count": 6,
+    "elapsed_seconds": 1.187498,
+    "outputs": 1
+  },
+  {
+    "id": "a2-pair-grid",
+    "execution_count": 7,
+    "elapsed_seconds": 0.537491,
+    "outputs": 2
+  },
+  {
+    "id": "a2-quality-metrics",
+    "execution_count": 8,
+    "elapsed_seconds": 0.139471,
+    "outputs": 2
+  },
+  {
+    "id": "a2-quality-plots",
+    "execution_count": 9,
+    "elapsed_seconds": 0.566019,
+    "outputs": 2
+  },
+  {
+    "id": "a2-class-similarity",
+    "execution_count": 10,
+    "elapsed_seconds": 0.378055,
+    "outputs": 2
+  },
+  {
+    "id": "a2-ambiguity-screen",
+    "execution_count": 11,
+    "elapsed_seconds": 0.508862,
+    "outputs": 3
+  },
+  {
+    "id": "a3-preprocessing",
+    "execution_count": 12,
+    "elapsed_seconds": 0.086906,
+    "outputs": 1
+  },
+  {
+    "id": "a3-augmentation-preview",
+    "execution_count": 13,
+    "elapsed_seconds": 0.445773,
+    "outputs": 2
+  },
+  {
+    "id": "a3-review-decisions",
+    "execution_count": 14,
+    "elapsed_seconds": 0.009173,
+    "outputs": 3
+  },
+  {
+    "id": "b1-features",
+    "execution_count": 15,
+    "elapsed_seconds": 0.789657,
+    "outputs": 2
+  },
+  {
+    "id": "b1-pca",
+    "execution_count": 16,
+    "elapsed_seconds": 16.274211,
+    "outputs": 1
+  },
+  {
+    "id": "b1-variance-plot",
+    "execution_count": 17,
+    "elapsed_seconds": 0.239393,
+    "outputs": 1
+  },
+  {
+    "id": "b2-clustering",
+    "execution_count": 18,
+    "elapsed_seconds": 3.558171,
+    "outputs": 5
+  },
+  {
+    "id": "b2-selection-freeze",
+    "execution_count": 19,
+    "elapsed_seconds": 0.398207,
+    "outputs": 2
+  },
+  {
+    "id": "b3-external-evaluation",
+    "execution_count": 20,
+    "elapsed_seconds": 0.105009,
+    "outputs": 1
+  },
+  {
+    "id": "b3-pca-projections",
+    "execution_count": 21,
+    "elapsed_seconds": 0.964668,
+    "outputs": 2
+  },
+  {
+    "id": "b3-contingency-plots",
+    "execution_count": 22,
+    "elapsed_seconds": 1.169998,
+    "outputs": 1
+  },
+  {
+    "id": "b3-representative-images",
+    "execution_count": 23,
+    "elapsed_seconds": 0.854299,
+    "outputs": 5
+  },
+  {
+    "id": "b3-class-structure",
+    "execution_count": 24,
+    "elapsed_seconds": 0.036855,
+    "outputs": 4
+  }
+]

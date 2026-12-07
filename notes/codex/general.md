@@ -84,3 +84,27 @@
 - Added image-level centroid-margin screening to `plan.md`; switched candidate crop padding to reflection after observing black borders. Benefit has not been validation-tested.
 - `git diff --check` passed; `notes/antigravity/` has no changes. No commit/push performed for this development milestone.
 - Outstanding coursework development: Part B feature/PCA/clustering experiments and Part C model/validation/final evaluation remain unimplemented; final report/submission remain student work.
+
+## 2026-12-07 17:19 GMT — Step 05: Part B development started
+
+- Working tree was clean at the start of this task. Implementing Part B in the existing notebook, with code cells/inline comments only, coursework brief primary and practicals secondary.
+- Use existing local `.venv`, cached official CIFAR-10 data and Apple M1 CPU for NumPy/scikit-learn computations; no Colab setup or new dependency is required. Available API signatures were checked against the installed library.
+- Parts A/B will be executed together from a fresh kernel after the additions. This repeats required descriptive/quality auditing but does not run a classifier on test data; classifier final-test count remains 0.
+
+## 2026-12-07 — Step 06: Part B executed and verified
+
+- Appended 10 code cells; full notebook now **24 executed code cells / 0 Markdown / 0 error outputs**, counts 1–24, **16 inline figures** (7 A + 9 B). Exact execution metadata/durations: `outputs/ab_execution_manifest.json`.
+- Two complete A+B executions: **36.06820187496487 s** and **44.37858183402568 s** wall time. Part B itself: **25.269282583030872 s** and **24.342253708047792 s**. Raw full-SVD PCA dominates Part B compute; detailed per-PCA/fit/score times are saved. These are local CPU runs, not CNN training timings; second run reuses Ward caches.
+- Same **5,000 training / 500 validation / 500 test**, seed **40**, unchanged source-index checksum. Part B uses only training images. New fit/selection cells statically checked for references to class labels/held-out arrays; none found. First Part B label use is `b3-external-evaluation`, after freeze JSON is saved.
+- Raw pixels **3,072→99 PCA dimensions / 0.9003525732939714 variance**; RGB histograms **48→27 / 0.9060423602667004**. Fixed minimum 90% rule, full SVD, no whitening. Histogram bins 16/channel, per-channel unit sum, separate StandardScaler per representation.
+- **56** candidate fits (two representations × two algorithms × 14 k values); same **1,000** training rows score every configuration, every candidate cluster represented, no fallback. All four silhouette maxima at **k=2**; no substitution of ten clusters after observing class labels.
+- Selected assignment SHA-256 hashes and PCA values match exactly across both executions; settings saved before label-based metrics. Configuration `outputs/b_configuration.json`; frozen settings `outputs/b_selection_frozen.json`; numeric sweep `outputs/b_cluster_selection_scores.csv`; evaluation `outputs/b_external_metrics.csv`.
+- Selected silhouette / ARI / NMI:
+  - raw_pixels/kmeans: **0.16576722865663154 / 0.017274151130347738 / 0.031349203238515345**, k=2, cluster sizes [2096, 2904].
+  - raw_pixels/ward: **0.16710264000930386 / 0.004042488754882683 / 0.011964163829862349**, k=2, cluster sizes [3844, 1156].
+  - rgb_histograms/kmeans: **0.12768952346940785 / 0.009411831963630365 / 0.016709907385363727**, k=2, cluster sizes [2491, 2509].
+  - rgb_histograms/ward: **0.11285488510964967 / 0.0075082303320186915 / 0.013365937462273415**, k=2, cluster sizes [2325, 2675].
+- Weak class agreement and large brightness differences support a coarse appearance-group interpretation. Detailed class counts, representative IDs, figures and limitations logged in `notes/codex/part_b.md`; these are factual development records, not report/reflection prose.
+- Visual-only revisions: discrete cluster colourbar instead of 20-colour scale, target-focused variance x range, no scatter outlines. Original plots and run-1 numerical summaries preserved. Added post-selection cluster appearance statistics; no fitting/selection settings changed after class inspection.
+- Dataset/virtualenv/caches/binary arrays remain ignored. Notebook reconstructs required data/outputs from its code and official dataset; temporary `/tmp` orchestration is not a submission dependency. No new packages installed, no Git commit/push performed.
+- Repeated Part A audit in the two full development runs; no classifier trained or inferred on test images. **Classifier final-test evaluation count remains 0**. Part C still to implement; report and all reflections remain student work.
