@@ -1,0 +1,85 @@
+{
+  "method": "relative gap between nearest two training class-centroid RMSE distances",
+  "threshold_quantile": 0.01,
+  "threshold": 0.0005943244184924495,
+  "candidate_count": 50,
+  "margin_summary": {
+    "count": 5000.0,
+    "mean": 0.04541355931707555,
+    "std": 0.04000704289911783,
+    "min": 5.18379318336686e-07,
+    "25%": 0.015337658095428638,
+    "50%": 0.03449796756001916,
+    "75%": 0.06383315094013495,
+    "max": 0.31165847995557344
+  },
+  "review_examples": [
+    {
+      "train_row": 1243,
+      "official_train_index": 27541,
+      "actual_class": "ship",
+      "nearest_centroid": "automobile",
+      "second_centroid": "dog",
+      "first_rmse": 0.23083664720304775,
+      "second_rmse": 0.2308367668640536,
+      "relative_margin": 5.18379318336686e-07,
+      "candidate": true
+    },
+    {
+      "train_row": 1029,
+      "official_train_index": 7773,
+      "actual_class": "dog",
+      "nearest_centroid": "cat",
+      "second_centroid": "dog",
+      "first_rmse": 0.15963756686489122,
+      "second_rmse": 0.1596396579686416,
+      "relative_margin": 1.3098898964001665e-05,
+      "candidate": true
+    },
+    {
+      "train_row": 324,
+      "official_train_index": 38715,
+      "actual_class": "ship",
+      "nearest_centroid": "truck",
+      "second_centroid": "ship",
+      "first_rmse": 0.273865063585208,
+      "second_rmse": 0.27386924234086496,
+      "relative_margin": 1.5258214545123187e-05,
+      "candidate": true
+    },
+    {
+      "train_row": 2853,
+      "official_train_index": 41722,
+      "actual_class": "frog",
+      "nearest_centroid": "frog",
+      "second_centroid": "bird",
+      "first_rmse": 0.12447567228413399,
+      "second_rmse": 0.12447854677039843,
+      "relative_margin": 2.3092222226431665e-05,
+      "candidate": true
+    },
+    {
+      "train_row": 2780,
+      "official_train_index": 13589,
+      "actual_class": "frog",
+      "nearest_centroid": "cat",
+      "second_centroid": "deer",
+      "first_rmse": 0.14014540250726848,
+      "second_rmse": 0.14015166244552923,
+      "relative_margin": 4.466545848636143e-05,
+      "candidate": true
+    },
+    {
+      "train_row": 398,
+      "official_train_index": 3106,
+      "actual_class": "frog",
+      "nearest_centroid": "cat",
+      "second_centroid": "bird",
+      "first_rmse": 0.1658492544859284,
+      "second_rmse": 0.16585667876559443,
+      "relative_margin": 4.4763224015302935e-05,
+      "candidate": true
+    }
+  ],
+  "limitation": "Average colour/layout ambiguity screen; not semantic ambiguity or label-error proof."
+}

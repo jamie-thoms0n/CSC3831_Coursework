@@ -1,0 +1,9 @@
+{
+  "within_train_pairs": 0,
+  "within_train_affected_images": 0,
+  "train_test_pairs": 0,
+  "train_test_affected_train_images": 0,
+  "train_test_affected_test_images": 0,
+  "within_train_row_pairs": [],
+  "train_test_row_pairs": []
+}

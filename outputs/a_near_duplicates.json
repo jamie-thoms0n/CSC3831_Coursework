@@ -1,0 +1,56 @@
+{
+  "measure": "RMSE over 3072 RGB values scaled to [0,1]",
+  "candidate_interpretation": "numerical candidates requiring visual review",
+  "within_train": {
+    "comparisons": 12497500,
+    "threshold": 0.05,
+    "candidate_pairs": 0,
+    "minimum_rmse": 0.06612133838763332,
+    "maximum_rmse": 0.9255395665031397,
+    "elapsed_seconds": 1.006867374991998,
+    "nearest": [
+      [
+        3432,
+        4163,
+        0.06612133838763332
+      ],
+      [
+        2170,
+        2382,
+        0.06749091723390865
+      ],
+      [
+        1509,
+        4128,
+        0.06768279284946896
+      ]
+    ],
+    "candidates": []
+  },
+  "train_test": {
+    "comparisons": 2500000,
+    "threshold": 0.05,
+    "candidate_pairs": 0,
+    "minimum_rmse": 0.06441051806379912,
+    "maximum_rmse": 0.9088748516991736,
+    "elapsed_seconds": 0.11661870800890028,
+    "nearest": [
+      [
+        3322,
+        33,
+        0.06441051806379912
+      ],
+      [
+        3615,
+        374,
+        0.06969373268173862
+      ],
+      [
+        2480,
+        374,
+        0.07626288277518219
+      ]
+    ],
+    "candidates": []
+  }
+}

@@ -1,0 +1,14 @@
+numpy
+pandas
+matplotlib
+seaborn
+scikit-learn
+scipy
+threadpoolctl
+torch
+torchvision
+pillow
+nbformat
+nbclient
+ipykernel
+certifi

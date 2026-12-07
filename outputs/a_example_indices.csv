@@ -1,0 +1,11 @@
+class,train_row,official_train_index
+airplane,2893,6313
+automobile,3639,41859
+bird,114,7552
+cat,3491,49478
+deer,2076,4263
+dog,4766,15130
+frog,142,5268
+horse,254,41473
+ship,1976,36650
+truck,3316,30637

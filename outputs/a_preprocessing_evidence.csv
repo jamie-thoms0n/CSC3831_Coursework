@@ -1,0 +1,6 @@
+decision,observed_evidence,status
+Keep native 32x32 RGB resolution,Native images already 32x32; reviewed examples have limited object detail,Implemented; no resizing
+Training-channel normalisation,"RGB means=[0.4918481653922696, 0.482164282100348, 0.44569496996759234]; stds=[0.24692346831222395, 0.24298188468818854, 0.2613121848487143]",Implemented; training normalised means/stds numerically verified
+Retain quality/ambiguity candidates and disclose redundancy,175 quality flags; 50 centroid flags; 2 visually likely near-duplicate pairs in shortlist,No automatic deletion; candidate flags are not established errors
+Training-only horizontal flip and 4px reflection-padded crop,Objects occupy different positions; zero-padded preview introduced black borders,Candidate for Part C validation comparison; benefit not yet measured
+Deterministic validation/test preprocessing,Fixed held-out splits; stochastic augmentation would vary evaluation inputs,Implemented transform; no classifier test evaluation performed

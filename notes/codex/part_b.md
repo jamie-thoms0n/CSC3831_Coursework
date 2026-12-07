@@ -16,3 +16,18 @@ Source: `cvai_coursework_2026-1.pdf`, pp. 2–3; marking criteria p. 4. **Maximu
 - Link each comparison to exact outputs and saved figures. Optional external cluster metrics, if used, must be identified as post-selection evaluation, not a selection criterion.
 - Reflection requirement: what the results taught about the data, limitations and possible next steps. **Student alone must write it without AI help** (p. 4).
 - Pending evidence: feature representations, PCA results, clustering settings/scores, cluster interpretations and figure paths are **not yet available**.
+
+## 2026-12-07 — Step 02: core comparison simplified (not executed)
+
+- `plan.md` now defines 5,000 training rows in fixed order: 3,072-D flattened normalised pixels versus 48-D RGB histograms (16 equal-width bins per channel over `[0,1]`, each channel normalised by pixel count). This replaces open-ended HSV/spatial/embedding alternatives; embeddings/DBSCAN remain optional.
+- Each representation gets training-fitted feature-wise scaling and independent PCA, retaining the smallest number of components reaching 90% cumulative explained variance. Record constant-feature handling; PC1/PC2 displays are separate from clustering dimensions. No actual component count/variance has been measured.
+- Planned methods/settings: k-means (`n_init=10`, `random_state=40`) and Ward agglomerative clustering with Euclidean distance; k=2–15. Select by maximum silhouette, tie by smaller k; inertia is supporting descriptive evidence only.
+- Score on the same fixed 1,000-row seed-selected subset across candidates; record cluster coverage. If subsampling makes a score undefined, use a common full-data scoring scope for that comparison and disclose it. Do not compare representation geometries as if silhouette values were on an identical scale.
+- Freeze configurations before label-based contingency tables, ARI/NMI and interpretation. All settings are prospective; no feature arrays, PCA fits, clusters, metrics or figures were produced.
+
+## 2026-12-07 — Step 03: Part A inputs now available; Part B not run
+
+- `notebook.ipynb` now executes Phase 0 / Part A. Available inputs are the fixed **5,000 training images (500/class)** and training-channel statistics, seed **40**, no cleaning removals. Raw image size **32×32×3 / 3,072 features**; actual array preparation in `data-splits` and `a1-channel-stats`.
+- Relevant observed audit facts: closest class centroids cat/dog **0.03191163362770602 RMSE**, deer/frog **0.034729567017460196**; visually distinct bird/frog and bird/airplane examples have similar background colours. These support investigating the planned raw-pixel/histogram comparison, but are not clustering results.
+- Two likely near-duplicate within-training pairs in reviewed shortlist are retained/disclosed; no exact duplicates. Keep this potential redundancy in mind when interpreting clusters.
+- Part A uses labels for centroid diagnostics; Part B must continue to exclude labels from feature-setting/PCA/cluster-count selection. No PCA components/variance, clusters, silhouette, ARI or NMI have been measured yet.

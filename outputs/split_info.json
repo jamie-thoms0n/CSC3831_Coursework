@@ -1,0 +1,14 @@
+{
+  "seed": 40,
+  "train": 5000,
+  "validation": 500,
+  "test": 500,
+  "train_validation_index_overlap": 0,
+  "train_validation_source": "official CIFAR-10 training pool",
+  "test_source": "official CIFAR-10 test pool",
+  "index_sha256": {
+    "train": "a8b8972deae861378fa9860e7a88a9076dfccc43ad4b38f6b79a15c9070b1305",
+    "validation": "aaa926632917b04a50b73414377f9f4f6fd1139c40d688c7ed23ef579c3b0779",
+    "test": "6be352c42ac2956380ef1c73ff61d11cde9f828a7771d30918fa135ef7ca5579"
+  }
+}

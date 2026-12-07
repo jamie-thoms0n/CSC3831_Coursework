@@ -1,0 +1,11 @@
+class,train,validation,test
+airplane,500,50,50
+automobile,500,50,50
+bird,500,50,50
+cat,500,50,50
+deer,500,50,50
+dog,500,50,50
+frog,500,50,50
+horse,500,50,50
+ship,500,50,50
+truck,500,50,50

@@ -1,0 +1,34 @@
+[
+  {
+    "reason": "Minimum brightness",
+    "train_row": 2324,
+    "source_index": 44674,
+    "class": "automobile",
+    "metric": "brightness",
+    "value": 0.07708573352243775
+  },
+  {
+    "reason": "Maximum brightness",
+    "train_row": 1591,
+    "source_index": 9881,
+    "class": "airplane",
+    "metric": "brightness",
+    "value": 0.9893993401783518
+  },
+  {
+    "reason": "Minimum contrast",
+    "train_row": 3656,
+    "source_index": 26723,
+    "class": "airplane",
+    "metric": "contrast",
+    "value": 0.030746355143964076
+  },
+  {
+    "reason": "Minimum sharpness",
+    "train_row": 3322,
+    "source_index": 11650,
+    "class": "bird",
+    "metric": "laplacian_variance",
+    "value": 0.0009030511881400784
+  }
+]

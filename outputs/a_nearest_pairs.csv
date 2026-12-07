@@ -1,0 +1,7 @@
+scope,rank,left_row,right_row,left_source_index,right_source_index,left_class,right_class,rmse
+train/train,1,3432,4163,38226,4643,truck,truck,0.06612133838763332
+train/train,2,2170,2382,45320,49135,bird,frog,0.06749091723390865
+train/train,3,1509,4128,29738,9650,deer,deer,0.06768279284946896
+train/test,1,3322,33,11650,6738,bird,airplane,0.06441051806379912
+train/test,2,3615,374,21710,3912,ship,ship,0.06969373268173862
+train/test,3,2480,374,9664,3912,ship,ship,0.07626288277518219

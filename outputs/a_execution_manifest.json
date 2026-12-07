@@ -1,0 +1,86 @@
+[
+  {
+    "id": "setup",
+    "execution_count": 1,
+    "elapsed_seconds": 3.556895,
+    "outputs": 1
+  },
+  {
+    "id": "data-splits",
+    "execution_count": 2,
+    "elapsed_seconds": 2.550194,
+    "outputs": 2
+  },
+  {
+    "id": "a1-channel-stats",
+    "execution_count": 3,
+    "elapsed_seconds": 0.086791,
+    "outputs": 1
+  },
+  {
+    "id": "a1-class-grid",
+    "execution_count": 4,
+    "elapsed_seconds": 0.432818,
+    "outputs": 2
+  },
+  {
+    "id": "a2-exact-duplicates",
+    "execution_count": 5,
+    "elapsed_seconds": 0.035186,
+    "outputs": 1
+  },
+  {
+    "id": "a2-near-duplicates",
+    "execution_count": 6,
+    "elapsed_seconds": 1.211988,
+    "outputs": 1
+  },
+  {
+    "id": "a2-pair-grid",
+    "execution_count": 7,
+    "elapsed_seconds": 0.544392,
+    "outputs": 2
+  },
+  {
+    "id": "a2-quality-metrics",
+    "execution_count": 8,
+    "elapsed_seconds": 0.151409,
+    "outputs": 2
+  },
+  {
+    "id": "a2-quality-plots",
+    "execution_count": 9,
+    "elapsed_seconds": 0.61622,
+    "outputs": 2
+  },
+  {
+    "id": "a2-class-similarity",
+    "execution_count": 10,
+    "elapsed_seconds": 0.609744,
+    "outputs": 2
+  },
+  {
+    "id": "a2-ambiguity-screen",
+    "execution_count": 11,
+    "elapsed_seconds": 0.575499,
+    "outputs": 3
+  },
+  {
+    "id": "a3-preprocessing",
+    "execution_count": 12,
+    "elapsed_seconds": 0.10826,
+    "outputs": 1
+  },
+  {
+    "id": "a3-augmentation-preview",
+    "execution_count": 13,
+    "elapsed_seconds": 0.457724,
+    "outputs": 2
+  },
+  {
+    "id": "a3-review-decisions",
+    "execution_count": 14,
+    "elapsed_seconds": 0.01332,
+    "outputs": 3
+  }
+]
